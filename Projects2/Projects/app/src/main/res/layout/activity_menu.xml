@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:background="@drawable/ic_launcher_background"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Purpose Section -->
+        <TextView
+            android:id="@+id/titlePurpose"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=" FaceeBook"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="#000000"
+            android:padding="8dp"
+            android:background="#DDDDDD" />
+
+        <TextView
+            android:id="@+id/detailsPurpose"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="This app is designed to demonstrate a simple login screen using Android Studio. It helps users learn the basics of UI design, user interaction, and navigation between activities."
+            android:textColor="#333333"
+            android:visibility="gone"
+            android:layout_marginTop="4dp" />
+
+        <!-- Website Section -->
+        <TextView
+            android:id="@+id/titleWebsite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🌐 Website"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="#000000"
+            android:padding="8dp"
+            android:layout_marginTop="16dp"
+            android:background="#DDDDDD" />
+
+        <TextView
+            android:id="@+id/detailsWebsite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Visit our official website at:\nwww.example.com\nHere you'll find detailed documentation, tutorials, and feature updates."
+            android:textColor="#333333"
+            android:visibility="gone"
+            android:layout_marginTop="4dp" />
+
+        <!-- Contact Section -->
+        <TextView
+            android:id="@+id/titleContact"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📞 Contact Us"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="#000000"
+            android:padding="8dp"
+            android:layout_marginTop="16dp"
+            android:background="#DDDDDD" />
+
+        <TextView
+            android:id="@+id/detailsContact"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Have questions or need support?\nEmail: support@example.com\nPhone: +1 (123) 456-7890\nWe're here to help you 24/7!"
+            android:textColor="#333333"
+            android:visibility="gone"
+            android:layout_marginTop="4dp" />
+
+    </LinearLayout>
+</ScrollView>
